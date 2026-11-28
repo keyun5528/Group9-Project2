@@ -1,7 +1,7 @@
 # Group9_Project2
 
 ### Topic:    
-**Google SynthID: Spotting AI with Invisible Watermarks**
+**Google SynthID Detector: Expanding AI Content Verification to the World**
 
 ### Youtube Link:   
 [Youtube Link]()
