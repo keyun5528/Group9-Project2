@@ -39,31 +39,24 @@ If AI-generated content has no detectable watermark, should we automatically tru
   - Designed and created the presentation slides.
 
 
-## Sources:
+## Sources
 
-1. **Google Official Blog — SynthID Detector Global Expansion**   
-https://blog.google/innovation-and-ai/models-and-research/google-deepmind/synth-id-ai-content/
+1. **Title:** Watermarking AI-generated text and video with SynthID (Google DeepMind)      
+   **Link:** https://deepmind.google/en/blog/watermarking-ai-generated-text-and-video-with-synthid/      
+   **Used for:** How the text and video watermarks work     
 
-2. **Google DeepMind — SynthID Technology Overview**   
-https://deepmind.google/models/synthid/
+2. **Title:** Google's SynthID: A Guide With Examples (DataCamp)        
+   **Link:** https://www.datacamp.com/tutorial/synthid      
+   **Used for:** How SynthID works for text, images, video and audio; edit and paraphrasing limits
 
-3. **Google DeepMind — Watermarking AI-Generated Text and Video with SynthID**   
-https://deepmind.google/en/blog/watermarking-ai-generated-text-and-video-with-synthid/
+3. **Title:** Google SynthID Detector Simplifies Watermark Detection and Expands Support to Other AI Providers (InfoQ, Oct 2026)       
+   **Link:** https://infoq.com/news/2026/10/synthid-watermarking-detector      
+   **Used for:** Detector only works for partner companies (Google, OpenAI, NVIDIA, Kakao); not Meta or Microsoft     
 
-4. **Full Fact — Investigation of SynthID Detector**   
-https://fullfact.org/toolkit/google-synthid-detector-flagging-apparently-real-images/
+4. **Title:** Google's SynthID Detector Goes Public With OpenAI and Nvidia Support (eWeek, Oct 8, 2026)       
+   **Link:** https://www.eweek.com/news/googles-synthid-detector-goes-public-with-openai-and-nvidia-support/      
+   **Used for:** Public detector launch; no watermark does not prove content is human-made
 
-5. **Ars Technica — SynthID Detector Global Expansion**   
-https://arstechnica.com/ai/2026/10/google-rolls-out-improved-synthid-ai-content-detector-now-available-globally/
-
-6. **DataCamp — SynthID: A Guide to Google's AI Watermarking Technology**   
-https://www.datacamp.com/tutorial/synthid
-
-7. **InfoQ — SynthID Watermarking Detector**   
-https://infoq.com/news/2026/10/synthid-watermarking-detector
-
-8. **eWeek — Google's SynthID Detector Goes Public with OpenAI and NVIDIA Support**   
-https://www.eweek.com/news/googles-synthid-detector-goes-public-with-openai-and-nvidia-support/
-
-9. **GIGAZINE — Reverse SynthID Project**   
-https://www.gigazine.net/gsc_news/en/20260413-reverse-synthid
+5. **Title:** Researchers want Google's AI watermark disassembled / reverse-SynthID (GIGAZINE, Apr 2026)       
+   **Link:** https://www.gigazine.net/gsc_news/en/20260413-reverse-synthid      
+   **Used for:** Claim that the watermark can be removed (not confirmed by Google)
