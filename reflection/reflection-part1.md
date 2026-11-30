@@ -47,4 +47,35 @@
   said it could not verify participation, which seems inconsistent. Claude found
   specific problems ChatGPT did not: the Part 1 grammar, the missing Full Fact
   source, the empty About section, and commits concentrated in the last day.
-- **Which was more useful:** Claude's feedback was more detailed
+- **Which was more useful:** Claude's feedback was more detailed and easier to act
+  on. Part of the reason is our own prompt. We limited ChatGPT to 300 words, which
+  left little room for evidence, while Claude had no limit. Claude also read our
+  scripts directly, so it could point to exact lines. ChatGPT's answer was shorter
+  and easier to scan, but more general.
+
+### A4. Do We Agree With the AI's Grade?
+- **Fair?** We think 43/50 is fair. Our topic, README and GitHub workflow are
+  strong, and the lost marks match real weaknesses such as the rough Part 1 script,
+  the missing source and the late commits.
+- **Surprises:** It was surprising that two different AIs gave the same total.
+  We also did not expect Claude to notice that the Full Fact source in our script
+  was missing from the README, or that the Part 1 script had grammar mistakes.
+- **What the AI got wrong or missed:** ChatGPT said we should clarify that a
+  missing watermark does not prove content is human-made, but our Part 2 script
+  already says this, so it did not fully read our work. Its 1/4 for participation
+  was a guess rather than evidence. Claude could not watch the video, so it could
+  not judge our delivery, pacing or slides. Neither AI could see our group's
+  private effort, such as who helped with the slides or the recording.
+
+### A5. What Would We Do Differently?
+- **What we would change:** Start earlier and commit steadily instead of
+  finishing most work in the last day or two. Write the scripts as natural spoken
+  sentences, explain technical terms with a simple analogy, list every source we
+  mention (including Full Fact), fill in the repository description and topics,
+  and post our discussion question for replies from other groups.
+- **What is not worth changing:** Making the video explain more technical detail
+  or more societal examples. We are limited to 3 minutes, and adding more would
+  hurt the clarity the rubric asks for. We also would not worry about the
+  suggestion to document every contribution in more detail, since the README and
+  commit messages already show who did what. [CONFIRM: edit to match your group's
+  real view.]
