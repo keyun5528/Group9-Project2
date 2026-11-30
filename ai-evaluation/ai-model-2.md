@@ -1,3 +1,4 @@
+
 # Group 9 – Google SynthID Project: Grading Report
 
 > **Basis:** Graded from pasted repo content (README, part scripts, folder listings, contributor list). The YouTube video could not be opened, so everything about the video itself is unassessed.
@@ -35,3 +36,4 @@
 - **Caveat:** Based on pasted text, not the live repo, so anything missing from the paste may exist.
 
 **To firm up the grade:** provide the video transcript with exact runtime, the `ai-evaluation/` and `reflection/` contents, and the issue and PR list.
+
