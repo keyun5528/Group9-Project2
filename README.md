@@ -4,7 +4,7 @@
 **Google SynthID Detector: Expanding AI Content Verification to the World**
 
 ## Youtube Link:   
-[Youtube Link]()
+[Youtube Link](https://youtu.be/3Qrcq-WUHts?si=7UFgwV9_ka2Z8TgS)
 
 ## Summary:    
 This project explores Google's SynthID Detector and its role in identifying AI-generated content. We examine its October 2026 global expansion, how invisible digital watermarks help verify supported media, and its potential to improve online transparency.   
