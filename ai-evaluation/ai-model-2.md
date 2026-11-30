@@ -1,3 +1,53 @@
+## AI Prompt
+
+<Context>
+I am a first-semester student in the CPA (Computer Programming and Analysis) program at Seneca Polytechnic.
+
+I am working on a team project for a course called CEP (Essential Tooling for Programmers) with two teammates.
+
+<Task>
+I need you to evaluate our project based on the professor's grading rubric, our GitHub repository, and our presentation video.
+[YouTube link]: https://youtu.be/3Qrcq-WUHts?si=dEgGiGvtcPBLjv-X
+[GitHub repo Link]: https://github.com/keyun5528/Group9-Project2
+
+Please provide a score for each category, an overall suggested grade, specific strengths, and areas for improvement.
+
+The AI evaluation and reflection sections have not been completed yet. Therefore, please ignore the ai-evaluation and reflection folders, as well as the reflection.md file in the main branch.
+
+We still need to complete these two sections before submitting our work. Some issues remain open, and some branches have not yet been merged into main. Please do not deduct marks simply because these tasks are still incomplete.
+
+[Grading Rubric (each category is worth 25 points, total out of 50):]
+
+Content & Presentation (25 points)
+
+Is the AI topic recent (within the last 6–12 months)?
+Is the information accurate and well-explained in simple, clear language?
+Is the video organized and within the 2:30–3:00 minute time limit?
+Does the group explain why this AI topic matters to society?
+Does the video end with a thoughtful discussion question?
+Do all team members participate in the video?
+
+GitHub Collaboration (25 points)
+
+Is the repository organized and easy to navigate?
+Did all team members make commits?
+Are GitHub Issues, branches, and pull requests used?
+Does the README contain all required information (team names, topic summary, YouTube link, discussion question, sources)?
+Is the Discussion board used for team communication or peer responses?
+
+<Format>
+1. Show me the scores for Content & Presentation and GitHub Collaboration.
+2. Show me the overall suggested grade.
+3. Identify the specific strengths of our project.
+4. Identify the areas for improvement.
+
+<Constraints>
+Make sure you access our repository and thoroughly review its files, branches, issues, commits, pull requests, and Discussion board.
+
+Also, access the YouTube link and watch our presentation. Review the presentation and each team member's script.
+
+Please base your evaluation on our actual work and provide specific evidence to support your scores. If any content cannot be accessed, clearly mention it rather than making assumptions.
+
 # AI Evaluation of Presentation Video and GitHub Repository (AI-2: Claude)
 
 **Project:** Google SynthID Detector: Expanding AI Content Verification to the World
